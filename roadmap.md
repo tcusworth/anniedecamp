@@ -15,3 +15,7 @@
 # The Unexpected West blog
 - [x] Build the supplied article with three uploaded photos and the requested search information.
 - [x] Link it from Blog, verify editorial references, and check desktop and mobile reading; all images, gallery link, metadata and sitemap verified.
+
+# Hide merchandise links
+- [x] Remove the Shop Merchandise link from the header menu, footer and gallery copy; keep the /shop page itself.
+- [x] Take the merchandise page out of the sitemap so search engines stop linking to it.

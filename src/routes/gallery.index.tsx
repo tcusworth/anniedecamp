@@ -47,8 +47,7 @@ function GalleryPage() {
         <h2 className="ct-page-title">Gallery</h2>
         <p className="ct-page-lead">
           Paintings and fine art prints. Originals ship directly from the studio in Aspen; prints
-          are produced to order and shipped worldwide. Tote bags and other studio goods live on the{" "}
-          <a href="/shop">merchandise page</a>.
+          are produced to order and shipped worldwide.
         </p>
 
         <p className="ct-gallery-promo">
