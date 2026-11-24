@@ -19,3 +19,6 @@
 # Hide merchandise links
 - [x] Remove the Shop Merchandise link from the header menu, footer and gallery copy; keep the /shop page itself.
 - [x] Take the merchandise page out of the sitemap so search engines stop linking to it.
+
+# Home carousel additions
+- [x] Add the Words Warriors/guitar photo, the shop shelving photo and the sculpture/table photo to the home page slideshow.

@@ -17,6 +17,9 @@ import img3837Asset from "@/assets/home-IMG_3837.jpg.asset.json";
 import img3836Asset from "@/assets/home-IMG_3836.jpg.asset.json";
 import img3834Asset from "@/assets/home-IMG_3834.jpg.asset.json";
 import img3823Asset from "@/assets/home-IMG_3823.jpg.asset.json";
+import wordsWarriorsAsset from "@/assets/home-words-warriors-guitar.jpg.asset.json";
+import shopShelvingAsset from "@/assets/home-shop-shelving-portrait.jpg.asset.json";
+import sculptureTableAsset from "@/assets/home-sculpture-table-portrait.jpg.asset.json";
 
 type Slide = { src: string; caption: string; url: string; alt: string };
 
@@ -128,6 +131,24 @@ const SLIDES: Slide[] = [
     caption: "Annie Decamp - works on display",
     url: "/gallery",
     alt: "Annie Decamp vibrant portrait of a woman with a yellow cross over her face on a textured green wall above a sofa",
+  },
+  {
+    src: wordsWarriorsAsset.url,
+    caption: "Annie Decamp - works on display",
+    url: "/gallery",
+    alt: "Annie Decamp painting of two figures against a torn American flag with the words Words Warriors, displayed above a guitar and a mandolin",
+  },
+  {
+    src: shopShelvingAsset.url,
+    caption: "Annie Decamp - works on display",
+    url: "/gallery",
+    alt: "Annie Decamp portrait painting hung in a shop above white shelves of pillows, blankets and glass bottles",
+  },
+  {
+    src: sculptureTableAsset.url,
+    caption: "Annie Decamp - works on display",
+    url: "/gallery",
+    alt: "Annie Decamp framed portrait painting on a wall above a wooden table holding a black looped sculpture",
   },
 ];
 
